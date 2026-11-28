@@ -18,7 +18,18 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student based in Chenn
 **Currently strengthening:** Data structures, SQL and AWS fundamentals.  
 **Open to:** AI/ML, software and data engineering internships and graduate roles.
 
-## 02 / Technical toolkit
+## 02 / Selected engineering projects
+
+<p align="center">
+<a href="https://github.com/Mohansithaiya/rap-electrical-inspection-api"><img src="./assets/project-1.svg" width="48%" alt="rap-electrical-inspection-api"></a>
+<a href="https://github.com/Mohansithaiya/budgeted-document-ai-agent"><img src="./assets/project-2.svg" width="48%" alt="budgeted-document-ai-agent"></a>
+</p>
+<p align="center">
+<a href="https://github.com/Mohansithaiya/YOLO-COCO-Visual-Search-Streamlit-GitHub"><img src="./assets/project-3.svg" width="48%" alt="YOLO-COCO-Visual-Search-Streamlit-GitHub"></a>
+<a href="https://github.com/Mohansithaiya/NAMMANADU-Platform"><img src="./assets/project-4.svg" width="48%" alt="NAMMANADU-Platform"></a>
+</p>
+
+## 03 / Technical toolkit
 
 <table>
 <tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=python,java" alt="Python, Java"></td></tr>
@@ -28,15 +39,11 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student based in Chenn
 <tr><td><b>Cloud &amp; Tools</b></td><td><img src="https://skillicons.dev/icons?i=aws,git,github" alt="AWS, Git, GitHub"><br><sub>AWS fundamentals</sub></td></tr>
 </table>
 
-## 03 / Engineering focus
+## 04 / Engineering focus
 
 | Applied AI | Data-driven systems | Software engineering |
 | :--- | :--- | :--- |
 | Computer vision and object detection | Predictive modeling and analytics | Maintainable, user-focused applications |
-
-## 04 / Projects
-
-<a href="https://github.com/Mohansithaiya?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_work-View_repositories-0284C7?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories"></a>
 
 ## 05 / GitHub activity
 
