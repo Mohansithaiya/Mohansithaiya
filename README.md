@@ -52,6 +52,6 @@ I'm a B.Tech Artificial Intelligence and Machine Learning student based in Chenn
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohansithaiya&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="Repository language statistics" height="165">
 </p>
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohansithaiya&amp;bg_color=0d1117&amp;color=94a3b8&amp;line=38bdf8&amp;point=f8fafc&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%"></p>
+<p align="center"><a href="https://github.com/Mohansithaiya#year-list-container"><img src="https://img.shields.io/badge/GitHub-View_contribution_activity-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View GitHub contribution activity"></a></p>
 
 <p align="center"><sub>CHENNAI, INDIA &nbsp; / &nbsp; AI & ML &nbsp; / &nbsp; CLASS OF 2027</sub></p>
